@@ -14,20 +14,20 @@ $ which pdfscale
 #### Run upgrade
 ```
 $ pdfscale --upgrade
-pdfscale v2.3.1 - Self Upgrade
+pdfscale v2.3.4 - Self Upgrade
 
 Preparing download to temp folder
- > /tmp/pdfScale_24899.tar.gz
+ > /tmp/pdfScale_20180412-050220.tar.gz
 Downloading file with wget
 
 Extracting compressed file
 
-   Current Version is: 2.3.1
+   Current Version is: 2.3.4
 Downloaded Version is: 2.3.4
 
-Seems like the downloaded version is newer that the one installed.
+Seems like we have downloaded the same version that is installed.
 
-Are you sure that you want to replace the current instalation with the downloaded one?
+Are you sure that you want to replace the current installation with the downloaded one?
 Y/y to continue, anything else to cancel > y
 
 Upgrading...
@@ -36,10 +36,13 @@ There was an error when copying the new version.
 Do you want to retry using sudo (as root)?
 Y/y to continue, anything else to cancel > y
 Upgrading with sudo...
-[sudo] senha para paulo: 
 
 Success! Upgrade finished!
  > /usr/local/bin/pdfscale
+
+Cleaning up downloaded files from /tmp
+ > /tmp/pdfScale_20180412-050220.tar.gz > Ok
+ > /tmp/pdfScale-master > Ok
 ```
 ## Example on CygWin
 On Cygwin there is no need for root even on system installs
