@@ -2,7 +2,7 @@
 Since `v2.3.0`, pdfScale can self-upgrade from the master github repository.  
 Since `v2.3.4`, pdfScale can receive `--assume-yes` and `--insecure` as upgrade parameters.  
   
-Please note that even though `pdfScale` can ignore prompts with `--assume-yes`, `sudo` may still ask for your password, depending on how you configured your `sudo` options for your user and pdfScale.  
+Please note that even though `pdfScale` can ignore prompts with `--assume-yes`, `sudo` may still ask for your password, if the installation fails with permission errors. On that case, the installation will then be retried with `sudo`.  
    
 ## Example on Linux Mint 18.3  
   
